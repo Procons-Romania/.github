@@ -76,6 +76,6 @@ Vulnerabilities found by our team and published through coordinated disclosure:
 
 ## Contact
 
-[procons.ro/contact](https://procons.ro/contact) · [contact@procons.ro](mailto:contact@procons.ro)
+[procons.ro/contact](https://procons.ro/contact) · [contact@procons.ro](mailto:contact@procons.ro) · [LinkedIn](https://www.linkedin.com/company/procons-cybersecurity)
 
 <sub>SC Procons SRL · CUI RO2244770 · Brăila, România</sub>
